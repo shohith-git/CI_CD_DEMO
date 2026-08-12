@@ -3,19 +3,19 @@ name: Python CI
 on:
     push:
         branches:
-            -main
+            - main
             
     pull_request:
         branches:
-            -main
+            - main
             
     workflow_dispatch:
 
 jobs:
     build-and-test:
-        runs_on: ubuntu-latest
+        runs-on: ubuntu-latest
         
-    steps: 
+        steps: 
         - name: Checkout Code
           uses: actions/checkout@v4
 
